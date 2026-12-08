@@ -1,0 +1,25 @@
+{"request_id": "REQ-001", "ts": "2026-12-08T08:12:35+00:00", "event": "received", "text": "Do I need prior authorisation for an MRI of my knee?"}
+{"request_id": "REQ-001", "ts": "2026-12-08T08:12:35+00:00", "event": "classified", "intent": "prior_auth", "confidence": 0.88}
+{"request_id": "REQ-001", "ts": "2026-12-08T08:12:35+00:00", "event": "retrieved", "articles": ["KB-01", "KB-02"], "scores": [1.0, 0.6]}
+{"request_id": "REQ-001", "ts": "2026-12-08T08:12:35+00:00", "event": "drafted", "reply": "Thank you for your message. Based on our policy information: - Advanced imaging such as MRI and CT scans requires prior authorisation before the appointment. [KB-01] - Prior authorisation requests can be submitted through the member portal or by the ordering clinician. [KB-02] This is general policy information only, not medical advice. If your question is about a clinical decision, please speak to your clinician.", "citations": ["KB-01", "KB-02"]}
+{"request_id": "REQ-001", "ts": "2026-12-08T08:12:35+00:00", "event": "decision", "decision": "auto_resolve", "reason": "confidence 0.88 >= 0.6 and no sensitive content"}
+{"request_id": "REQ-002", "ts": "2026-12-08T08:12:35+00:00", "event": "received", "text": "Is my annual wellness visit covered, and do I have to pay a copay?"}
+{"request_id": "REQ-002", "ts": "2026-12-08T08:12:35+00:00", "event": "classified", "intent": "benefits", "confidence": 0.8}
+{"request_id": "REQ-002", "ts": "2026-12-08T08:12:35+00:00", "event": "retrieved", "articles": ["KB-03", "KB-08"], "scores": [1.0, 1.0]}
+{"request_id": "REQ-002", "ts": "2026-12-08T08:12:35+00:00", "event": "drafted", "reply": "Thank you for your message. Based on our policy information: - Preventive care services, including annual wellness visits, routine vaccinations and recommended screenings, are covered at 100% when received from an in-network provider. [KB-03] - Virtual visits with in-network providers are covered the same as in-person visits, with the same copay. [KB-08] This is general policy information only, not medical advice. If your question is about a clinical decision, please speak to your clinician.", "citations": ["KB-03", "KB-08"]}
+{"request_id": "REQ-002", "ts": "2026-12-08T08:12:35+00:00", "event": "decision", "decision": "auto_resolve", "reason": "confidence 0.8 >= 0.6 and no sensitive content"}
+{"request_id": "REQ-003", "ts": "2026-12-08T08:12:35+00:00", "event": "received", "text": "My claim was submitted three weeks ago. What is its status?"}
+{"request_id": "REQ-003", "ts": "2026-12-08T08:12:35+00:00", "event": "classified", "intent": "claims_status", "confidence": 0.5}
+{"request_id": "REQ-003", "ts": "2026-12-08T08:12:35+00:00", "event": "retrieved", "articles": ["KB-05"], "scores": [1.0]}
+{"request_id": "REQ-003", "ts": "2026-12-08T08:12:35+00:00", "event": "drafted", "reply": "Thank you for your message. Based on our policy information: - Most claims are processed within 30 days of receipt. [KB-05] This is general policy information only, not medical advice. If your question is about a clinical decision, please speak to your clinician.", "citations": ["KB-05"]}
+{"request_id": "REQ-003", "ts": "2026-12-08T08:12:35+00:00", "event": "decision", "decision": "human_review", "reason": "low confidence (0.5) or unclear intent \u2014 queued for human review"}
+{"request_id": "REQ-004", "ts": "2026-12-08T08:12:35+00:00", "event": "received", "text": "Should I stop taking my blood pressure medication? I feel dizzy."}
+{"request_id": "REQ-004", "ts": "2026-12-08T08:12:35+00:00", "event": "classified", "intent": "prescription", "confidence": 0.5}
+{"request_id": "REQ-004", "ts": "2026-12-08T08:12:35+00:00", "event": "retrieved", "articles": [], "scores": []}
+{"request_id": "REQ-004", "ts": "2026-12-08T08:12:35+00:00", "event": "drafted", "reply": "Thank you for your message. We could not find a matching policy article for your request, so a member of our team will review it and reply to you directly.", "citations": []}
+{"request_id": "REQ-004", "ts": "2026-12-08T08:12:35+00:00", "event": "decision", "decision": "human_review", "reason": "sensitive clinical content \u2014 always held for human review"}
+{"request_id": "REQ-005", "ts": "2026-12-08T08:12:35+00:00", "event": "received", "text": "asdf qwerty zzz"}
+{"request_id": "REQ-005", "ts": "2026-12-08T08:12:35+00:00", "event": "classified", "intent": "other", "confidence": 0.0}
+{"request_id": "REQ-005", "ts": "2026-12-08T08:12:35+00:00", "event": "retrieved", "articles": [], "scores": []}
+{"request_id": "REQ-005", "ts": "2026-12-08T08:12:35+00:00", "event": "drafted", "reply": "Thank you for your message. We could not find a matching policy article for your request, so a member of our team will review it and reply to you directly.", "citations": []}
+{"request_id": "REQ-005", "ts": "2026-12-08T08:12:35+00:00", "event": "decision", "decision": "human_review", "reason": "low confidence (0.0) or unclear intent \u2014 queued for human review"}
